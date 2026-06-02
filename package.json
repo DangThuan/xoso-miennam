@@ -1,0 +1,9 @@
+{
+  "name": "xoso-miennam",
+  "version": "1.0.0",
+  "description": "Xổ số Miền Nam - Phân tích & Dự đoán",
+  "dependencies": {
+    "node-fetch": "^2.7.0",
+    "cheerio": "^1.0.0"
+  }
+}
